@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<article class="descricao-container"><h1>Erro {{ erro.code }}</h1><p>{{ erro.description }}</p><a class="botao-link" href="{{ url_for('procurar') }}">Voltar aos pets</a></article>{% endblock %}

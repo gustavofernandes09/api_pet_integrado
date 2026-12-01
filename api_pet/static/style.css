@@ -1,0 +1,309 @@
+html {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: #e0f7fa;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #0f172a;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: transparent;
+    background-image: 
+        radial-gradient(circle at 30px 38px, rgba(92, 225, 230, 0.45) 9px, transparent 10px),
+        radial-gradient(circle at 18px 24px, rgba(92, 225, 230, 0.45) 4.5px, transparent 5px),
+        radial-gradient(circle at 26px 18px, rgba(92, 225, 230, 0.45) 4.5px, transparent 5px),
+        radial-gradient(circle at 35px 18px, rgba(92, 225, 230, 0.45) 4.5px, transparent 5px),
+        radial-gradient(circle at 42px 24px, rgba(92, 225, 230, 0.45) 4.5px, transparent 5px),
+        radial-gradient(circle at 90px 92px, rgba(92, 225, 230, 0.45) 9px, transparent 10px),
+        radial-gradient(circle at 78px 78px, rgba(92, 225, 230, 0.45) 4.5px, transparent 5px),
+        radial-gradient(circle at 86px 72px, rgba(92, 225, 230, 0.45) 4.5px, transparent 5px),
+        radial-gradient(circle at 95px 72px, rgba(92, 225, 230, 0.45) 4.5px, transparent 5px),
+        radial-gradient(circle at 102px 78px, rgba(92, 225, 230, 0.45) 4.5px, transparent 5px);
+    background-size: 120px 120px;
+}
+
+.caixa-imagem {
+    position: relative;     
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    margin-top: -40px;
+    margin-bottom: 50px;
+    overflow: hidden;
+}
+
+.caixa-imagem img {
+    width: 100%;                 
+    height: 85vh;               
+    object-fit: cover;
+    object-position: bottom;
+    display: block;
+}
+
+.titulo-dentro {
+    position: absolute; 
+    bottom: 40px;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: 90%;
+    max-width: 800px;
+    text-align: center;
+    color: #facc15;
+    font-size: 52px;
+    text-shadow: 
+        0 2px 3px #000000,
+        0 4px 8px #000000,
+        0 8px 16px #000000,
+        0 12px 30px rgba(0, 0, 0, 1),
+        0 0 50px rgba(0, 0, 0, 1),
+        0 0 80px rgba(0, 0, 0, 0.9);
+} 
+
+h1 {
+color: #607571;
+text-align: center;
+font-size: 28px;
+width: 90%;
+max-width: 600px;
+margin: 0 auto 25px auto;
+}
+
+.descricao-container {
+background-color: #f4f6f8;
+border: 2px solid #5ce1e6;
+border-radius: 15px;
+width: 90%;
+max-width: 600px;
+margin: 0 auto 50px auto;
+padding: 25px;
+box-sizing: border-box;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+form {
+background-color: #f4f6f8;
+border: 2px solid #5ce1e6;
+border-radius: 15px;
+width: 90%;
+max-width: 600px;
+margin: 0 auto 30px auto;
+padding: 25px;
+box-sizing: border-box;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+input {
+width: 100%;
+padding: 14px 16px;
+border: 2px solid #5ce1e6;
+border-radius: 10px;
+background-color: #ffffff;
+color: #0f172a;
+font-size: 16px;
+box-sizing: border-box;
+outline: none;
+}
+
+button {
+width: 100%;
+padding: 14px;
+margin-bottom: 15px; 
+background-color: #5ce1e6;
+color: #0f172a;
+border: none;
+border-radius: 10px;
+font-size: 18px;
+font-weight: bold;
+cursor: pointer;
+box-sizing: border-box;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #5ce1e6;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #0f172a;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    outline: none;
+    resize: vertical;
+}
+
+input::file-selector-button {
+    padding: 10px 16px;
+    margin-right: 12px;
+    background-color: #5ce1e6;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input::file-selector-button:hover {
+    background-color: #38bdf8;
+}
+
+button:hover {
+background-color: #38bdf8;
+}
+
+.moldura-mapa {
+    width: 98%;       
+    max-width: none;   
+    height: 85vh;      
+    margin: 0 auto 30px auto;
+    border: 2px solid #5ce1e6;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.moldura-mapa iframe {
+    width: 100%;
+    height: calc(85vh + 185px); 
+    margin-top: -185px;
+    border: 0;
+    display: block;
+}
+
+
+.titulo-fora {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  text-align: center;
+  color: #2C3E38;
+  font-size: 52px;
+  text-shadow: 2px 4px 6px rgba(0, 0, 0, 0.3);
+  padding-top: 0;
+}
+
+.caixa-Animais {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    margin-top: -40px;
+    margin-bottom: 50px;
+    padding: 0;
+    overflow: hidden;
+    display: block;
+}
+
+.caixa-Animais img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.container-cards {
+    display: flex;
+    gap: 25px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+}
+
+.container-cards .descricao-container {
+    width: 50%;
+    max-width: none;
+    margin: 0;
+}
+
+.foto-card {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 24px;
+    margin: 0 auto 12px auto;
+    display: block;
+}
+
+.navegacao {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.botao-link {
+    display: inline-block;
+    padding: 14px 20px;
+    background-color: #5ce1e6;
+    color: #0f172a;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.botao-link:hover {
+    background-color: #38bdf8;
+}
+
+.ajuste-collie {
+    object-position: center 65%;
+    
+}
+
+
+/* ===== Página de adoção ===== */
+.status {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+.status-disponivel { background-color: #c8f7d4; color: #14532d; }
+.status-em_processo { background-color: #fef3c7; color: #78350f; }
+.status-adotado { background-color: #e2e8f0; color: #334155; }
+
+.aviso {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+label {
+    font-weight: bold;
+    color: #2C3E38;
+}
+/* Integração dos formulários e cards dinâmicos */
+select { width:100%; padding:14px; border:2px solid #5ce1e6; border-radius:10px; background:white; font:inherit; }
+.container-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.container-cards .descricao-container { width:100%; }
+.inline { display:inline; width:auto; padding:0; margin:0; border:0; background:none; box-shadow:none; }
+.inline button { margin:0; font-size:16px; }
+.pedido-form { width:100%; margin:12px 0 0; padding:10px; }
+.check { width:auto; }
+.moldura-mapa iframe { height:100%; margin:0; }
+@media(max-width:650px){ .container-cards{grid-template-columns:1fr;} .titulo-fora{font-size:34px;} }

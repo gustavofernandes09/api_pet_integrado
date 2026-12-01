@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Adote um Pet</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
+{% block banner %}{% endblock %}
+<nav class="navegacao"><a class="botao-link" href="{{ url_for('index') }}">Início</a><a class="botao-link" href="{{ url_for('procurar') }}">Pets para adoção</a><a class="botao-link" href="{{ url_for('mapa') }}">Mapa</a>{% if g.user %}{% if g.user.perfil == 'responsavel' %}<a class="botao-link" href="{{ url_for('formulario') }}">Cadastrar pet</a><a class="botao-link" href="{{ url_for('meus_pets') }}">Meus pets</a>{% endif %}<a class="botao-link" href="{{ url_for('listar_pedidos') }}">Pedidos</a><form class="inline" action="{{ url_for('logout') }}" method="post"><input type="hidden" name="csrf" value="{{ session.csrf }}"><button>Sair</button></form>{% else %}<a class="botao-link" href="{{ url_for('cadastro') }}">Criar conta</a>{% endif %}</nav>
+{% if g.user %}<p>Olá, {{ g.user.nome }} — {{ g.user.perfil }}</p>{% endif %}
+{% for msg in get_flashed_messages() %}<p class="aviso" role="status">{{ msg }}</p>{% endfor %}
+{% block content %}{% endblock %}</body></html>
